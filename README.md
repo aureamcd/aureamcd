@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá! Eu sou Áurea Letícia 👋
 
-<!--
-**aureamcd/aureamcd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Sistemas de Informação - UFPI  
+💻 Desenvolvedora Full Stack  
+📍 Picos - PI, Brasil
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho experiência em desenvolvimento web full stack,
+modelagem de bancos de dados e integração de sistemas.
+
+Atualmente participo de projetos de desenvolvimento
+de sistemas institucionais e pesquisa em interoperabilidade
+de sistemas de informação em saúde.
+
+## Tecnologias
+
+Frontend:
+React • Vue • HTML • CSS • JavaScript
+
+Backend:
+Node.js • Python • Flask • FastAPI
+
+Banco de Dados:
+PostgreSQL • MySQL • SQLite
+
+DevOps:
+Docker • Kubernetes • RabbitMQ
+
+## Contato
+
+📧 aurealet20146@gmail.com
